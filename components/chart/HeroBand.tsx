@@ -25,9 +25,14 @@ export function HeroBand({ category = "music" }: HeroBandProps) {
                 Live Data
               </span>
             </div>
-            <h1 className="font-display text-5xl font-bold tracking-tight text-text md:text-7xl lg:text-8xl">
+            <motion.h1 
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5, delay: 0.1 }}
+              className="font-display text-4xl font-extrabold tracking-tight text-text sm:text-5xl md:text-7xl lg:text-8xl"
+            >
               THE INDEX 100
-            </h1>
+            </motion.h1>
             <p className="max-w-xl text-lg text-text-muted md:text-xl">
               The definitive real-time momentum chart. Tracking the true velocity of the world's biggest tracks.
             </p>
